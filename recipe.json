@@ -1,0 +1,61 @@
+{
+  "id": "apick-video-subtitle-export",
+  "bin": "video-subtitle-export",
+  "title": "유튜브 자막 내보내기",
+  "description": "영상의 자막을 내려받아 텍스트 파일로 저장합니다. 회의록·요약·번역 전처리에 씁니다.",
+  "usage": "<파일.txt|값...>",
+  "input": {
+    "type": "lines",
+    "normalize": "url"
+  },
+  "options": [
+    {
+      "name": "lang",
+      "help": "자막 언어 코드",
+      "default": "ko"
+    }
+  ],
+  "steps": [
+    {
+      "id": "main",
+      "endpoint": "/rest/youtube_subtitle",
+      "params": {
+        "url": "{input}",
+        "lang": "{opt.lang}",
+        "format": "txt"
+      },
+      "saveText": {
+        "path": [
+          "text",
+          "subtitle",
+          "content"
+        ],
+        "ext": "txt"
+      }
+    }
+  ],
+  "columns": [
+    {
+      "name": "자막 글자 수",
+      "path": [
+        "text",
+        "subtitle",
+        "content"
+      ],
+      "fmt": "len"
+    },
+    {
+      "name": "언어",
+      "path": [
+        "lang",
+        "language"
+      ]
+    },
+    {
+      "name": "저장 파일",
+      "path": [
+        "저장파일"
+      ]
+    }
+  ]
+}
