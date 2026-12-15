@@ -8,18 +8,16 @@
   "mock": {
     "/rest/youtube_subtitle": {
       "text": "안녕하세요 오늘은 ...",
-      "lang": "ko",
       "cost": 30
     }
   },
   "expect": {
-    "언어": "ko"
+    "자막 글자 수": 13
   },
   "expectedRows": [
     {
       "입력값": "https://www.youtube.com/watch?v=abc",
       "자막 글자 수": 13,
-      "언어": "ko",
       "저장 파일": "out\\video-subtitle-export_https_www.youtube.com_watch_v_abc.txt",
       "처리상태": "완료"
     }

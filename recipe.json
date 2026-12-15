@@ -45,13 +45,6 @@
       "fmt": "len"
     },
     {
-      "name": "언어",
-      "path": [
-        "lang",
-        "language"
-      ]
-    },
-    {
       "name": "저장 파일",
       "path": [
         "저장파일"

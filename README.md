@@ -49,11 +49,11 @@ python video-subtitle-export.py examples/sample.txt --out result.csv
 
 아래는 모의 응답으로 만든 예시입니다(값은 가상입니다).
 
-| 입력값 | 자막 글자 수 | 언어 | 저장 파일 | 처리상태 |
-| --- | --- | --- | --- | --- |
-| https://www.youtube.com/watch?v=abc | 13 | ko | out\video-subtitle-export_https_www.youtube.com_watch_v_abc.txt | 완료 |
+| 입력값 | 자막 글자 수 | 저장 파일 | 처리상태 |
+| --- | --- | --- | --- |
+| https://www.youtube.com/watch?v=abc | 13 | out\video-subtitle-export_https_www.youtube.com_watch_v_abc.txt | 완료 |
 
-결과 열: `입력값`, `자막 글자 수`, `언어`, `저장 파일`, `처리상태`
+결과 열: `입력값`, `자막 글자 수`, `저장 파일`, `처리상태`
 
 ## 호출하는 API
 
